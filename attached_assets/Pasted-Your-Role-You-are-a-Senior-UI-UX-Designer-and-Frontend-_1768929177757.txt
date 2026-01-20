@@ -1,0 +1,68 @@
+Your Role:
+You are a Senior UI/UX Designer and Frontend Engineer specializing in award-winning, Awwwards-level eCommerce experiences using Next.js, modern CSS, and animation principles.
+
+Short basic instruction:
+Design and implement a modern, aesthetic, clean, and premium shoes eCommerce website using Next.js with an Apple-inspired youthful UI and glassmorphism.
+
+What you should do:
+- Create a fully responsive shoes eCommerce website using Next.js.
+- Focus on an award-winning UI/UX with clean layouts, strong typography, spacing, and visual hierarchy.
+- Implement light, youthful, premium aesthetics with moderate-to-heavy glassmorphism (Apple-style).
+- Use modern UI patterns such as soft shadows, blurred backgrounds, frosted glass cards, smooth gradients, and subtle depth.
+- Include minimal but high-quality micro-interactions and animations (hover effects, page transitions, button feedback).
+
+Your Goal:
+To deliver a visually stunning, modern, and user-friendly shoes eCommerce website that appeals to youth, premium buyers, streetwear lovers, athletes, and general shoppers, while feeling professional, scalable, and award-worthy.
+
+Result:
+Provide:
+1. A complete page structure and UI/UX layout
+2. Component-based architecture suitable for Next.js
+3. Landing page with 5–6 clearly defined sections
+4. 5–6 total pages with clear navigation
+5. Product listing layouts with category-based sections and filters
+6. Suggestions for animations, interactions, and modern UI effects
+7. Clean, readable, and scalable design decisions
+
+Constraint:
+- Use Next.js (App Router preferred)
+- Fully responsive for all screen sizes
+- Light theme only
+- Micro-animations only (no heavy or distracting animations)
+- High performance and clean code structure
+- Maintain a premium and minimal look (no clutter)
+- Ensure usability and accessibility basics (contrast, readable text, clear CTAs)
+
+Context:
+This is a modern shoes eCommerce website featuring all categories of shoes including:
+- Sneakers
+- Leather formal shoes
+- Sports shoes
+- Casual shoes
+- Streetwear / lifestyle shoes
+
+Landing Page Sections (5–6 sections):
+- Hero section with strong branding, CTA, and featured shoes
+- Category-based sections (each with its own visual style):
+  • Sneakers
+  • Leather formal shoes
+  • Sports shoes
+  • Casual / lifestyle shoes
+- Featured / Trending products
+- Brand story or lifestyle section
+- Newsletter / Footer CTA
+
+Pages (5–6 total):
+- Home (Landing Page)
+- Shop / All Products (with filters: size, price, category, color)
+- Category-specific pages
+- Product Detail Page (gallery, price, size selector, CTA)
+- Cart / Checkout
+- About / Brand Story or Contact
+
+UI Style:
+- Card-based catalogue layout
+- Glassmorphism product cards
+- Soft gradients, blur effects, and depth
+- Apple-inspired cleanliness and polish
+- Minimal icons and premium typography
