@@ -22,8 +22,8 @@ export default function Navbar() {
       )}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <Link href="/" className="text-2xl font-display font-bold tracking-tighter">
-          AIRWALKER
+        <Link href="/" className="text-4xl font-display font-bold tracking-tighter text-[#ff5c00]">
+          shooe
         </Link>
 
         <div className="hidden md:flex items-center space-x-8">
